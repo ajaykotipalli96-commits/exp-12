@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html ng-app="">
+<head>
+<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+
+<body>
+
+<h2>Student Greeting</h2>
+
+Enter Name:
+<input type="text" ng-model="name">
+
+<p>Hello {{name}}! Welcome.</p>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html ng-app="">
+<head>
+<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+
+<body>
+
+<form name="myForm">
+
+Enter Email:
+<input type="email" name="email" ng-model="email" required>
+
+<span style="color:red" ng-show="myForm.email.$error.email">
+Invalid Email Address
+</span>
+
+</form>
+
+</body>
+</html>
